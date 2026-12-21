@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="588" viewBox="0 0 1000 588">
+<title>KenDev / PLATE / DXF R12 / mm</title>
+<rect width="1000" height="588" rx="18" fill="#f3f6f9"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<rect x="97" y="92" width="770" height="396" fill="white" stroke="#a9bacc" stroke-width="1.5" stroke-dasharray="6 5"/>
+<text x="32" y="34" font-size="18" font-weight="bold" text-anchor="start" transform="rotate(0 32 34)" fill="#102e51">PLATE</text>
+<text x="964" y="34" font-size="18" font-weight="bold" text-anchor="end" transform="rotate(0 964 34)" fill="#102e51">KENDEV   /   DXF</text>
+<path d="M206.45000 344.45000L206.45000 148.65000 M206.45000 148.65000L208.65000 146.45000 M208.65000 146.45000L755.35000 146.45000 M755.35000 146.45000L756.45000 344.45000 M206.45000 344.45000L397.85000 344.45000 M206.45000 344.45000L207.55000 432.45000 M207.55000 432.45000L756.45000 432.45000 M756.45000 432.45000L756.45000 344.45000 M397.85000 344.45000L389.05000 325.75000 M389.05000 325.75000L383.55000 303.75000 M383.55000 303.75000L383.55000 276.25000 M383.55000 276.25000L392.35000 246.55000 M392.35000 246.55000L403.35000 228.95000 M403.35000 228.95000L425.35000 208.05000 M425.35000 208.05000L446.25000 197.05000 M446.25000 197.05000L468.25000 191.55000 M468.25000 191.55000L495.75000 191.55000 M495.75000 191.55000L525.45000 200.35000 M525.45000 200.35000L538.65000 208.05000 M538.65000 208.05000L551.85000 219.05000 M551.85000 219.05000L566.15000 237.75000 M566.15000 237.75000L574.95000 255.35000 M574.95000 255.35000L580.45000 277.35000 M580.45000 277.35000L579.35000 309.25000 M579.35000 309.25000L566.15000 344.45000 M561.75000 344.45000L559.55000 352.15000 M559.55000 352.15000L536.45000 373.05000 M536.45000 373.05000L518.85000 381.85000 M518.85000 381.85000L494.65000 388.45000 M494.65000 388.45000L462.75000 387.35000 M462.75000 387.35000L437.45000 378.55000 M437.45000 378.55000L411.05000 359.85000 M411.05000 359.85000L403.35000 351.05000 M403.35000 351.05000L402.25000 345.55000 M561.75000 344.45000L402.25000 345.55000 M566.15000 344.45000L756.45000 344.45000" stroke="#102e51" fill="none" stroke-width="3.3" stroke-linecap="round"/>
+<path d="M206.45 344.45 L206.45 128" stroke="#007369" fill="none" stroke-width="1.4" stroke-dasharray="6 4"/>
+<path d="M199.45 135 L213.45 121" stroke="#007369" fill="none" stroke-width="2.4" stroke-dasharray="none"/>
+<path d="M756.45 344.45 L756.45 128" stroke="#007369" fill="none" stroke-width="1.4" stroke-dasharray="6 4"/>
+<path d="M749.45 135 L763.45 121" stroke="#007369" fill="none" stroke-width="2.4" stroke-dasharray="none"/>
+<path d="M206.45 128 L756.45 128" stroke="#007369" fill="none" stroke-width="2.2" stroke-dasharray="none"/>
+<text x="481.45" y="117" font-size="25" font-weight="bold" text-anchor="middle" transform="rotate(0 481.45 117)" fill="#007369">100 mm</text>
+<circle cx="206.45" cy="344.45" r="6.8" fill="#007369" stroke="white" stroke-width="2.5"/>
+<circle cx="756.45" cy="344.45" r="6.8" fill="#007369" stroke="white" stroke-width="2.5"/>
+<path d="M756.45 432.45 L814 432.45" stroke="#007369" fill="none" stroke-width="1.5" stroke-dasharray="6 4"/>
+<path d="M807 439.45 L821 425.45" stroke="#007369" fill="none" stroke-width="2.4" stroke-dasharray="none"/>
+<circle cx="756.45" cy="432.45" r="6.8" fill="#007369" stroke="white" stroke-width="2.5"/>
+<path d="M755.35 146.45 L814 146.45" stroke="#007369" fill="none" stroke-width="1.5" stroke-dasharray="6 4"/>
+<path d="M807 153.45 L821 139.45" stroke="#007369" fill="none" stroke-width="2.4" stroke-dasharray="none"/>
+<circle cx="755.35" cy="146.45" r="6.8" fill="#007369" stroke="white" stroke-width="2.5"/>
+<path d="M814 432.45 L814 146.45" stroke="#007369" fill="none" stroke-width="2.2" stroke-dasharray="none"/>
+<text x="846" y="289.45" font-size="25" font-weight="bold" text-anchor="middle" transform="rotate(-90 846 289.45)" fill="#007369">52 mm</text>
+<path d="M207.55 432.45 L207.55 457" stroke="#ae461b" fill="none" stroke-width="1.4" stroke-dasharray="6 4"/>
+<path d="M200.55 464 L214.55 450" stroke="#ae461b" fill="none" stroke-width="2.4" stroke-dasharray="none"/>
+<path d="M756.45 432.45 L756.45 457" stroke="#ae461b" fill="none" stroke-width="1.4" stroke-dasharray="6 4"/>
+<path d="M749.45 464 L763.45 450" stroke="#ae461b" fill="none" stroke-width="2.4" stroke-dasharray="none"/>
+<path d="M207.55 457 L756.45 457" stroke="#ae461b" fill="none" stroke-width="2.2" stroke-dasharray="none"/>
+<text x="482" y="487" font-size="25" font-weight="bold" text-anchor="middle" transform="rotate(0 482 487)" fill="#ae461b">99.8 mm</text>
+<circle cx="207.55" cy="432.45" r="6.8" fill="#ae461b" stroke="white" stroke-width="2.5"/>
+<circle cx="756.45" cy="432.45" r="6.8" fill="#ae461b" stroke="white" stroke-width="2.5"/>
+<text x="482" y="543" font-size="23" font-weight="bold" text-anchor="middle" transform="rotate(0 482 543)" fill="#61738a">140 × 72 mm   /   36 LINE</text>
+</g></svg>
