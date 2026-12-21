@@ -1,4 +1,4 @@
-[По-русски](README.ru.md) · KenDev
+[По-русски](README.ru.md) · KenDev · [PNG to SVG lesson with two practice images](one-line/README.md)
 
 # Check DXF scale with two reference measurements
 

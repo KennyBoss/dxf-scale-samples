@@ -1,4 +1,4 @@
-[English](README.md) · KenDev
+[English](README.md) · KenDev · [К уроку о двойных линиях в SVG — два PNG и результаты обводки](one-line/README.ru.md)
 
 # Как проверить масштаб DXF по двум размерам
 
