@@ -2,6 +2,8 @@
 
 # Check DXF scale with two reference measurements
 
+[Download all practice files as a ZIP, 114 KB](https://github.com/KennyBoss/dxf-scale-samples/archive/c7fdc19e399146033ac4f4dde16b46760f54743a.zip) · [One-minute video on double lines in SVG, in Russian](https://youtu.be/QiQ9Ojz8yoY)
+
 Open the [sample plate](02_plate.dxf) in your CAD application. Choose millimeters on import, turn on endpoint snapping and zoom to extents. All lines are on the **TRACE** layer.
 
 ## 1. Why the same plate measures both 100 and 99.8 mm

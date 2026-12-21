@@ -2,6 +2,10 @@
 
 # Как убрать двойную линию при переводе PNG в SVG
 
+[Посмотреть урок, 1 минута](https://youtu.be/QiQ9Ojz8yoY) · [Скачать примеры в ZIP, 114 КБ](https://github.com/KennyBoss/dxf-scale-samples/archive/c7fdc19e399146033ac4f4dde16b46760f54743a.zip)
+
+Распакуйте архив и откройте папку `one-line`. В ней два исходных PNG и четыре результата в SVG.
+
 Скачайте один из двух рисунков и откройте его в [бесплатном конвертере «План в линии»](https://plan-v-linii.singlemole128.chatgpt.site/?utm_source=other&utm_campaign=double_line). Изображение обрабатывается в браузере.
 
 | Серая середина | Белый просвет |
