@@ -4,6 +4,8 @@
 
 [Watch the one-minute lesson in Russian](https://youtu.be/QiQ9Ojz8yoY) · [Download the practice ZIP, 114 KB](https://github.com/KennyBoss/dxf-scale-samples/archive/c7fdc19e399146033ac4f4dde16b46760f54743a.zip)
 
+[Compare both drawings in your browser](https://kendev.ru/en/png-to-svg/?utm_source=github). Switch between thresholds 150 and 220 and check which gap stays open.
+
 Extract the ZIP and open the `one-line` folder for the two original PNGs and four SVG results.
 
 Save one of these two drawings and open it in [Plan to Lines](https://plan-v-linii.singlemole128.chatgpt.site/en/?utm_source=other&utm_campaign=double_line). You can trace and download one SVG at a time for free. Your browser processes the image locally.

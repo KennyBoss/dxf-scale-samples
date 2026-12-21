@@ -26,6 +26,8 @@ Measure the horizontal distance between the outside faces of the vertical walls 
 
 [Source PNG](plan.png) · [Traced SVG](01_plan.svg) · [Traced DXF](01_plan.dxf)
 
+[Calculate the effect of a one-pixel error](https://kendev.ru/en/dxf-scale/?utm_source=github#calculator). On this plan, shifting the second mark one pixel to the right shortens the 10,200 mm span by 29.48 mm with a 345 px reference, or 9.99 mm with a 1,020 px reference.
+
 ## How to read the batch report
 
 [Report.csv](Report.csv) gives the full image dimensions, including margins. The geometry bounds include every line on TRACE, even grid marks and extension lines.
