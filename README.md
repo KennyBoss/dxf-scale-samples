@@ -2,7 +2,9 @@
 
 # Check DXF scale with two reference measurements
 
-[Download all practice files as a ZIP, 114 KB](https://github.com/KennyBoss/dxf-scale-samples/archive/c7fdc19e399146033ac4f4dde16b46760f54743a.zip) · [One-minute video on double lines in SVG, in Russian](https://youtu.be/QiQ9Ojz8yoY)
+[Download all practice files as a ZIP](https://github.com/KennyBoss/dxf-scale-samples/archive/refs/heads/main.zip) · [One-minute video on double lines in SVG, in Russian](https://youtu.be/QiQ9Ojz8yoY)
+
+[Open the plate JPG in the converter](https://kendev.ru/en/?utm_source=github&example=plate#start). Reduce the minimum stroke length from 5 pixels to 4. Look where the horizontal line meets the circle, then [compare the two DXF files](https://kendev.ru/en/jpg-to-dxf/?utm_source=github).
 
 Open the [sample plate](02_plate.dxf) in your CAD application. Choose millimeters on import, turn on endpoint snapping and zoom to extents. All lines are on the **TRACE** layer.
 
@@ -43,6 +45,8 @@ Both drawings are synthetic examples. Plan to Lines Pro 1.0 traced them with sep
 
 ## Try your own scan
 
-[Trace a scan and download SVG for free](https://plan-v-linii.singlemole128.chatgpt.site/en/?utm_source=other&utm_campaign=dxf_samples). Your browser processes the image locally.
+[Inspect a 30-drawing batch before you buy](https://kendev.ru/en/png-to-dxf/?utm_source=github). The free ZIP includes an SVG and a DXF for each sheet, plus one CSV report. These 30 examples use pixel coordinates. Use the two drawings above to check dimensions in millimeters.
+
+[Trace a scan and download SVG for free](https://kendev.ru/en/?utm_source=github#start). Your browser processes the image locally.
 
 [Plan to Lines Pro for desktop](https://app.lava.top/products/c2c5a6ec-cf20-4014-a1ed-f8f6db097c9f) costs 990 RUB once. It works offline, lets you set the scale for each sheet and exports DXF, SVG and a CSV report together in one ZIP. Each batch can include up to 30 PNG, JPG or WebP images, up to 20 MB each and 160 MB in total.

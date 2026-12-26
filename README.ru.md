@@ -2,7 +2,9 @@
 
 # Как проверить масштаб DXF по двум размерам
 
-[Скачать все учебные файлы одним ZIP, 114 КБ](https://github.com/KennyBoss/dxf-scale-samples/archive/c7fdc19e399146033ac4f4dde16b46760f54743a.zip) · [Урок про двойные линии в SVG, 1 минута](https://youtu.be/QiQ9Ojz8yoY)
+[Скачать все учебные файлы одним ZIP](https://github.com/KennyBoss/dxf-scale-samples/archive/refs/heads/main.zip) · [Урок про двойные линии в SVG, 1 минута](https://youtu.be/QiQ9Ojz8yoY)
+
+[Откройте JPG детали в конвертере](https://kendev.ru/?utm_source=github&example=plate#start). Уменьшите минимальную длину штриха с 5 пикселей до 4. Посмотрите, где линия касается окружности, и [сравните оба DXF](https://kendev.ru/jpg-to-dxf/?utm_source=github).
 
 Откройте [деталь в DXF](02_plate.dxf) в своей САПР. Задайте миллиметры при импорте и включите привязку к конечным точкам. Если чертёж не виден, покажите все объекты. Слой с линиями называется **TRACE**.
 
@@ -43,6 +45,8 @@
 
 ## Свой чертёж
 
-[Бесплатно проверить скан и скачать SVG](https://plan-v-linii.singlemole128.chatgpt.site/?utm_source=other&utm_campaign=dxf_samples). Изображение обрабатывается в браузере.
+[Проверить пакет из 30 чертежей до покупки](https://kendev.ru/png-to-dxf/?utm_source=github). В бесплатном архиве по одному SVG и DXF на каждый лист и общий отчёт CSV. Координаты в этом примере даны в пикселях. Для проверки размеров в миллиметрах используйте два чертежа выше.
+
+[Бесплатно проверить скан и скачать SVG](https://kendev.ru/?utm_source=github#start). Изображение обрабатывается в браузере.
 
 [«План в линии Pro» для компьютера](https://app.lava.top/products/c2c5a6ec-cf20-4014-a1ed-f8f6db097c9f) стоит 990 ₽ разово. Версия Pro работает офлайн, задаёт масштаб отдельно для каждого листа и сохраняет DXF, SVG и CSV одним архивом. До 30 файлов PNG, JPG или WebP, до 20 МБ каждый и 160 МБ на пакет.
